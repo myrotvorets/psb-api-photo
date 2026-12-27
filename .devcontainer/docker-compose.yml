@@ -41,7 +41,7 @@ services:
       - mysqldata:/var/lib/mysql
 
   adminer:
-    image: adminer:latest@sha256:f742dcf1b6ca95733b54c4e020488ce78f3e774d73543a6ded9b4eaea8974f3d
+    image: adminer:latest@sha256:352b9b23fd11edf088515c625a9f3b4fcf8fc5c168d6d021556cfd9ef228dd36
     environment:
       - ADMINER_DEFAULT_SERVER=mariadb
     restart: always
